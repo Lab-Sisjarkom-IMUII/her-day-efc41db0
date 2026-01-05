@@ -1,0 +1,11 @@
+{
+  "name": "HerDay",
+  "framework": "react",
+  "language": "typescript",
+  "buildCommand": "vite build",
+  "startCommand": "npm run dev",
+  "domain": "her-day",
+  "email": "dheasyahsaffana@gmail.com",
+  "secretKey": "imuii_b16a266ef77258a79388b8aedcc9fc413da92a618a07a815943b238c2389a0da",
+  "repoUrl": "https://github.com/Lab-Sisjarkom-IMUII/her-day-efc41db0.git"
+}
